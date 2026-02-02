@@ -1,0 +1,18 @@
+{
+  "prompt_type": "photorealistic suggestive indoor portrait",
+  "main_composition": "low-angle full-body view of a single young woman squatting playfully in a modern bright home interior, knees bent wide apart with hands resting on thighs, teasing confident expression looking directly at camera with subtle pout and raised eyebrows, dynamic pose emphasizing curves and legs, bright natural indoor lighting with clean white cabinets and wooden floor in background",
+  "subject": {
+    "description": "beautiful young woman in her early 20s, attractive feminine features with light natural makeup (defined dark eyeliner, long lashes, subtle contour, glossy nude lips), large expressive eyes, fair smooth skin with healthy glow, long loose wavy blonde hair with natural volume falling over shoulders and slight tousle",
+    "clothing": "fitted black long-sleeve mock-neck crop top or bodysuit with subtle stretch fabric ending at waist, paired with very short black high-cut shorts riding high on hips, sheer black pantyhose or tights with subtle opacity, completed with chunky black platform high-heeled shoes or loafers with thick soles",
+    "details": "playful teasing expression with direct eye contact and faint pout, hair naturally wavy with soft strands framing face, manicured neutral nails visible on hands, confident relaxed pose with knees wide and slight forward lean creating dramatic leg emphasis"
+  },
+  "environment": {
+    "foreground": "light wooden or laminate floor with subtle reflections",
+    "midground": "woman centered in open space",
+    "background": "modern bright home interior with white built-in cabinets or shelves containing books and decor, clean minimalist design with no clutter, subtle hallway or adjacent room visible"
+  },
+  "lighting_and_atmosphere": "bright even indoor daylight (likely from off-frame window) creating soft natural glow with warm highlights on skin, hair, black fabric sheen, and sheer pantyhose translucency, gentle shadows enhancing pose depth and curves, playful intimate casual vibe with high contrast between black outfit and light surroundings, photorealistic detail evoking teasing confidence",
+  "technical_quality": "highly detailed, sharp focus on subject with realistic fabric textures (stretch crop top matte, sheer pantyhose subtle pattern, platform shoe shine), hair movement, skin glow, and subtle makeup details, 8k resolution, professional candid selfie or portrait photography style with natural depth of field softly blurring distant cabinets",
+  "negative_prompt_suggestions": "blurry, deformed, extra limbs, harsh shadows, overexposed floor reflections, underexposed outfit details, low quality, cartoon, anime, text watermark except optional 'Did you notice?
+, extra people, cluttered background, unnatural proportions"
+}
